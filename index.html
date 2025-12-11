@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillLink Hub</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>Welcome to SkillLink Hub</h1>
+            <p>Learn Skills</p>
+            <p>Get Mentorship</p>
+            <p>Earn Income</p>
+        </header>
+
+        <nav>
+            <button onclick = "showPage('courses')">Courses</button>
+            <button onclick = "showPage('mentorship')">Mentorship</button>
+            <button onclick = "showPage('earnings')">Earnings</button>
+        </nav>
+
+        <!--Courses-->
+            <h2>High Demand Courses</h2>
+            <p>Explore our wide range of courses designed to help you learn new skills.</p>
+         <section id = "courses" class = "page">
+            <div id = "courseList"></div>>
+            <!--Information Technology & Computing-->
+             <!--Health Sciences & Allied Health-->
+             <!--Engineering & Technical Trades-->
+            <!--Business & Management-->
+         </section>
+
+        <!--Mentorship-->
+         
+            <h2>Available Mentorship Programs</h2>
+            <p>Connect with experienced mentors to guide you through your learning journey.</p>
+            <section id = "mentorship" class = "page hidden"></section>
+            <div id = "mentorshipList"></div>
+            </section>
+
+        <!--Earnings-->
+         
+            <h2>Earning Opportunities</h2>
+            <p>Discover ways to monetize your skills and earn income.</p>
+            <section id = "gigs" class = "page hidden"></section>
+            <div id = "gigsList"></div>
+         </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
+        
